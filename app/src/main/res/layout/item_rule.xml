@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- Left status indicator -->
+        <View
+            android:id="@+id/indicator"
+            android:layout_width="6dp"
+            android:layout_height="match_parent"
+            android:background="#CBD5E1"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- Text container -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtRuleTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rule Title"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#0F172A"/>
+
+            <TextView
+                android:id="@+id/txtRuleDesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rule description goes here"
+                android:textSize="12sp"
+                android:textColor="#64748B"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+
+        <!-- Arrow icon -->
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@android:drawable/ic_media_next"
+            app:tint="#94A3B8"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
