@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#6C63FF</color>
+    <color name="primary_dark">#4B44CC</color>
+    <color name="accent">#10B981</color>
+    <color name="accent_orange">#F59E0B</color>
+    <color name="background">#0F0E17</color>
+    <color name="surface">#1C1B2E</color>
+    <color name="surface_light">#2A2940</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A9A6C8</color>
+    <color name="garbage_red">#EF4444</color>
+    <color name="pothole_yellow">#F59E0B</color>
+    <color name="traffic_orange">#F97316</color>
+    <color name="noise_violet">#8B5CF6</color>
+    <color name="xp_green">#10B981</color>
+
+    <color name="divider">#2A2940</color>
+    <color name="nav_active">#6C63FF</color>
+    <color name="nav_inactive">#A9A6C8</color>
 </resources>

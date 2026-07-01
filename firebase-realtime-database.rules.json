@@ -1,0 +1,11 @@
+{
+  "rules": {
+    "reports": {
+      ".read": "auth != null",
+      "$reportId": {
+        ".write": "auth != null",
+        ".validate": "newData.hasChildren(['userId','type','latitude','longitude','timestamp'])"
+      }
+    }
+  }
+}

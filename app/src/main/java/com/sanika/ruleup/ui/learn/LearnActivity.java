@@ -14,6 +14,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.sanika.ruleup.R;
 import com.sanika.ruleup.model.FlashCard;
 import com.sanika.ruleup.ui.dashboard.DashboardActivity;
+import com.sanika.ruleup.ui.map.MapActivity;
 import com.sanika.ruleup.ui.profile.ProfileActivity;
 import com.sanika.ruleup.ui.rules.RulesActivity;
 
@@ -22,7 +23,7 @@ import java.util.List;
 
 public class LearnActivity extends AppCompatActivity {
 
-    LinearLayout btnDashboard, btnRules, btnProfile;
+    LinearLayout btnDashboard,btnMap, btnRules, btnProfile;
     ImageView imgFlash;
     TextView txtFlash;
     LinearLayout cardContainer;
@@ -37,6 +38,7 @@ public class LearnActivity extends AppCompatActivity {
         setContentView(R.layout.activity_learn);
 
         btnDashboard = findViewById(R.id.btnDashboard);
+        btnMap = findViewById(R.id.btnMap);
         btnRules = findViewById(R.id.btnRules);
         btnProfile = findViewById(R.id.btnProfile);
 
@@ -49,6 +51,9 @@ public class LearnActivity extends AppCompatActivity {
 
         btnRules.setOnClickListener(v ->
                 startActivity(new Intent(this, RulesActivity.class)));
+
+        btnMap.setOnClickListener(v ->
+                startActivity(new Intent(this, MapActivity.class)));
 
         btnProfile.setOnClickListener(v ->
                 startActivity(new Intent(this, ProfileActivity.class)));

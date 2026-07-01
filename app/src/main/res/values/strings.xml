@@ -1,3 +1,85 @@
 <resources>
     <string name="app_name">RuleUp</string>
+    <string name="hello_user">Hello, User</string>
+    <string name="dashboard_title">RuleUP Dashboard</string>
+    <string name="level_badge">Level 3 Civic Hero</string>
+    <string name="score_label">Score</string>
+    <string name="streak_label">Streak</string>
+    <string name="tier_gold">Gold</string>
+    <string name="streak_bonus">Bonus +0</string>
+    <string name="habit_insights">Habit Insights</string>
+    <string name="strongest">Strongest</string>
+    <string name="needs_focus">Needs Focus</string>
+    <string name="todays_activity">Today\'s Activity</string>
+    <string name="followed_today">Followed today: 0</string>
+    <string name="not_followed_today">Not followed today: 0</string>
+    <string name="small_habit_counts">Every small habit counts.</string>
+    <string name="streak_history">Streak History</string>
+    <string name="day_m">M</string>
+    <string name="day_t">T</string>
+    <string name="day_w">W</string>
+    <string name="day_f">F</string>
+    <string name="day_s">S</string>
+
+    <string name="civic_rules_title">Civic Rules</string>
+    <string name="civic_rules_subtitle">Know your rights and duties</string>
+    <string name="rules_tip">Complete more rules to build your streak.</string>
+    <string name="rule_category_default">Traffic</string>
+    <string name="rule_title_placeholder">Rule Title</string>
+    <string name="rule_desc_placeholder">Rule description goes here</string>
+    <string name="civic_rule">CIVIC RULE</string>
+
+    <string name="learn_title">Learn and Earn XP</string>
+    <string name="learn_hint">Swipe right = Correct, left = Incorrect</string>
+    <string name="lesson_category_traffic">Traffic Safety</string>
+    <string name="lesson_category_sanitation">Sanitation</string>
+    <string name="lesson_category_noise">Noise Laws</string>
+    <string name="lesson_category_rights">Civic Rights</string>
+    <string name="lesson_title_placeholder">Lesson Title</string>
+    <string name="lesson_desc_placeholder">Quick lesson summary goes here.</string>
+    <string name="lesson_xp_reward">+50 XP</string>
+    <string name="lesson_start">Start</string>
+
+    <string name="map_filter_all">All</string>
+    <string name="map_filter_garbage">Garbage</string>
+    <string name="map_filter_pothole">Pothole</string>
+    <string name="map_filter_traffic">Traffic</string>
+    <string name="map_filter_noise">Noise</string>
+    <string name="report_issue">Report issue</string>
+
+    <string name="profile_title">Profile</string>
+    <string name="profile_name">Civic Explorer</string>
+    <string name="profile_email">user@ruleup.app</string>
+    <string name="profile_rank">Civic Champion — Level 4</string>
+    <string name="profile_achievements">Achievement Badges</string>
+    <string name="badge_streaker">Streaker</string>
+    <string name="badge_rule_master">Rule Master</string>
+    <string name="badge_locked">Locked</string>
+    <string name="stat_total_xp">Total XP</string>
+    <string name="stat_reports_filed">Reports Filed</string>
+    <string name="stat_badges_earned">Badges Earned</string>
+    <string name="settings">Settings</string>
+    <string name="logout">Logout</string>
+
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_rules">Rules</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="recent_activity">Recent Activity</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="view_map">View Map</string>
+    <string name="browse_rules">Browse Rules</string>
+    <string name="learn_action">Learn</string>
+    <string name="your_reports">Your Reports</string>
+    <string name="total_reports">Total Reports</string>
+    <string name="community_reports">Community Reports</string>
+    <string name="xp_progress">XP Progress</string>
+    <string name="member_since">Member since Jan 2025</string>
+    <string name="civic_champion">Civic Champion</string>
+    <string name="streak_default">0 day streak</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_privacy">Privacy and Security</string>
+    <string name="settings_help">Help and Support</string>
 </resources>

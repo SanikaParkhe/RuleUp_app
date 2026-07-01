@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.cardview.widget.CardView
+<com.google.android.material.card.MaterialCardView
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_marginBottom="12dp"
-    app:cardCornerRadius="16dp"
-    app:cardElevation="4dp">
+    app:cardCornerRadius="20dp"
+    app:cardElevation="2dp"
+    app:cardUseCompatPadding="true"
+    app:cardBackgroundColor="@color/surface">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -20,7 +22,7 @@
             android:id="@+id/indicator"
             android:layout_width="6dp"
             android:layout_height="match_parent"
-            android:background="#CBD5E1"
+            android:background="@color/divider"
             android:layout_marginEnd="12dp"/>
 
         <!-- Text container -->
@@ -31,21 +33,33 @@
             android:orientation="vertical">
 
             <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_chip"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:text="@string/civic_rule"
+                android:textColor="@color/xp_green"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
                 android:id="@+id/txtRuleTitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Rule Title"
+                android:text="@string/rule_title_placeholder"
                 android:textStyle="bold"
                 android:textSize="14sp"
-                android:textColor="#0F172A"/>
+                android:layout_marginTop="6dp"
+                android:textColor="@color/text_primary"/>
 
             <TextView
                 android:id="@+id/txtRuleDesc"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Rule description goes here"
+                android:text="@string/rule_desc_placeholder"
                 android:textSize="12sp"
-                android:textColor="#64748B"
+                android:textColor="@color/text_secondary"
                 android:layout_marginTop="2dp"/>
         </LinearLayout>
 
@@ -54,8 +68,8 @@
             android:layout_width="18dp"
             android:layout_height="18dp"
             android:src="@android:drawable/ic_media_next"
-            app:tint="#94A3B8"/>
+            app:tint="@color/text_secondary"/>
 
     </LinearLayout>
 
-</androidx.cardview.widget.CardView>
+</com.google.android.material.card.MaterialCardView>
